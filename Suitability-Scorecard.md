@@ -1,4 +1,4 @@
 ## Description
 
 ## Sample
-https://raw.github.com/mfainshtein2/E-Portfolio/blob/master/downloads/Suitability_Report.pdf
+![Suitability Scorecard](https://github.com/mfainshtein2/E-Portfolio/blob/master/downloads/Suitability_Report.pdf)
