@@ -1,7 +1,7 @@
 ## Transferable Skills
-* **one:** acquired
-* **two:** acquired
-* **three:** acquired
+* **Time Management:** acquired
+* **Teamwork:** acquired
+* **Prioritization:** acquired
 
 ## Technical Skills
-* **only:** acquired
+* **Bug Fixing:** acquired
